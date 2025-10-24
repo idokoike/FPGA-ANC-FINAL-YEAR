@@ -1,0 +1,16 @@
+	component Audio is
+		port (
+			audio_if_conduit_end_XCK               : out   std_logic;        -- XCK
+			audio_if_conduit_end_ADCDAT            : in    std_logic := 'X'; -- ADCDAT
+			audio_if_conduit_end_ADCLRC            : in    std_logic := 'X'; -- ADCLRC
+			audio_if_conduit_end_DACDAT            : out   std_logic;        -- DACDAT
+			audio_if_conduit_end_DACLRC            : in    std_logic := 'X'; -- DACLRC
+			audio_if_conduit_end_BCLK              : in    std_logic := 'X'; -- BCLK
+			audio_pll_locked_export                : out   std_logic;        -- export
+			clk_clk                                : in    std_logic := 'X'; -- clk
+			i2c_scl_pio_external_connection_export : out   std_logic;        -- export
+			i2c_sda_pio_external_connection_export : inout std_logic := 'X'; -- export
+			reset_reset_n                          : in    std_logic := 'X'  -- reset_n
+		);
+	end component Audio;
+

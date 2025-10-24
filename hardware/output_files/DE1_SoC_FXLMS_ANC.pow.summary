@@ -1,0 +1,12 @@
+Power Analyzer Status : Successful - Fri Oct 24 06:48:13 2025
+Quartus Prime Version : 23.1std.0 Build 991 11/28/2023 SC Lite Edition
+Revision Name : DE1_SoC_FXLMS_ANC
+Top-level Entity Name : DE1_SoC_FXLMS_ANC
+Family : Cyclone V
+Device : 5CSEMA5F31C6
+Power Models : Final
+Total Thermal Power Dissipation : 429.61 mW
+Core Dynamic Thermal Power Dissipation : 0.84 mW
+Core Static Thermal Power Dissipation : 415.75 mW
+I/O Thermal Power Dissipation : 13.02 mW
+Power Estimation Confidence : Low: user provided insufficient toggle rate data

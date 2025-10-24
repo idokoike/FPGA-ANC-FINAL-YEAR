@@ -1,0 +1,144 @@
+/*
+WARNING: Do NOT edit the input and output ports in this file in a text
+editor if you plan to continue editing the block that represents it in
+the Block Editor! File corruption is VERY likely to occur.
+*/
+/*
+Copyright (C) 2023  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+*/
+(header "symbol" (version "1.1"))
+(symbol
+	(rect 0 0 544 344)
+	(text "Audio" (rect 256 -1 279 11)(font "Arial" (font_size 10)))
+	(text "inst" (rect 8 328 20 340)(font "Arial" ))
+	(port
+		(pt 0 88)
+		(input)
+		(text "audio_if_conduit_end_ADCDAT" (rect 0 0 133 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_ADCDAT" (rect 4 77 166 88)(font "Arial" (font_size 8)))
+		(line (pt 0 88)(pt 224 88)(line_width 1))
+	)
+	(port
+		(pt 0 104)
+		(input)
+		(text "audio_if_conduit_end_ADCLRC" (rect 0 0 133 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_ADCLRC" (rect 4 93 166 104)(font "Arial" (font_size 8)))
+		(line (pt 0 104)(pt 224 104)(line_width 1))
+	)
+	(port
+		(pt 0 136)
+		(input)
+		(text "audio_if_conduit_end_DACLRC" (rect 0 0 133 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_DACLRC" (rect 4 125 166 136)(font "Arial" (font_size 8)))
+		(line (pt 0 136)(pt 224 136)(line_width 1))
+	)
+	(port
+		(pt 0 152)
+		(input)
+		(text "audio_if_conduit_end_BCLK" (rect 0 0 115 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_BCLK" (rect 4 141 154 152)(font "Arial" (font_size 8)))
+		(line (pt 0 152)(pt 224 152)(line_width 1))
+	)
+	(port
+		(pt 0 192)
+		(input)
+		(text "clk_clk" (rect 0 0 27 12)(font "Arial" (font_size 8)))
+		(text "clk_clk" (rect 4 181 46 192)(font "Arial" (font_size 8)))
+		(line (pt 0 192)(pt 224 192)(line_width 1))
+	)
+	(port
+		(pt 0 312)
+		(input)
+		(text "reset_reset_n" (rect 0 0 56 12)(font "Arial" (font_size 8)))
+		(text "reset_reset_n" (rect 4 301 82 312)(font "Arial" (font_size 8)))
+		(line (pt 0 312)(pt 224 312)(line_width 1))
+	)
+	(port
+		(pt 0 72)
+		(output)
+		(text "audio_if_conduit_end_XCK" (rect 0 0 109 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_XCK" (rect 4 61 148 72)(font "Arial" (font_size 8)))
+		(line (pt 0 72)(pt 224 72)(line_width 1))
+	)
+	(port
+		(pt 0 120)
+		(output)
+		(text "audio_if_conduit_end_DACDAT" (rect 0 0 133 12)(font "Arial" (font_size 8)))
+		(text "audio_if_conduit_end_DACDAT" (rect 4 109 166 120)(font "Arial" (font_size 8)))
+		(line (pt 0 120)(pt 224 120)(line_width 1))
+	)
+	(port
+		(pt 544 72)
+		(output)
+		(text "audio_pll_locked_export" (rect 0 0 94 12)(font "Arial" (font_size 8)))
+		(text "audio_pll_locked_export" (rect 423 61 561 72)(font "Arial" (font_size 8)))
+		(line (pt 544 72)(pt 320 72)(line_width 1))
+	)
+	(port
+		(pt 0 232)
+		(output)
+		(text "i2c_scl_pio_external_connection_export" (rect 0 0 158 12)(font "Arial" (font_size 8)))
+		(text "i2c_scl_pio_external_connection_export" (rect 4 221 232 232)(font "Arial" (font_size 8)))
+		(line (pt 0 232)(pt 224 232)(line_width 1))
+	)
+	(port
+		(pt 0 272)
+		(bidir)
+		(text "i2c_sda_pio_external_connection_export" (rect 0 0 161 12)(font "Arial" (font_size 8)))
+		(text "i2c_sda_pio_external_connection_export" (rect 4 261 232 272)(font "Arial" (font_size 8)))
+		(line (pt 0 272)(pt 224 272)(line_width 1))
+	)
+	(drawing
+		(text "audio_if_conduit_end" (rect 100 43 320 99)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "XCK" (rect 229 67 476 144)(font "Arial" (color 0 0 0)))
+		(text "ADCDAT" (rect 229 83 494 176)(font "Arial" (color 0 0 0)))
+		(text "ADCLRC" (rect 229 99 494 208)(font "Arial" (color 0 0 0)))
+		(text "DACDAT" (rect 229 115 494 240)(font "Arial" (color 0 0 0)))
+		(text "DACLRC" (rect 229 131 494 272)(font "Arial" (color 0 0 0)))
+		(text "BCLK" (rect 229 147 482 304)(font "Arial" (color 0 0 0)))
+		(text "audio_pll_locked" (rect 321 43 738 99)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 290 67 616 144)(font "Arial" (color 0 0 0)))
+		(text "clk" (rect 209 163 436 339)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "clk" (rect 229 187 476 384)(font "Arial" (color 0 0 0)))
+		(text "i2c_scl_pio_external_connection" (rect 37 203 260 419)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 229 227 494 464)(font "Arial" (color 0 0 0)))
+		(text "i2c_sda_pio_external_connection" (rect 32 243 250 499)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "export" (rect 229 267 494 544)(font "Arial" (color 0 0 0)))
+		(text "reset" (rect 195 283 420 579)(font "Arial" (color 128 0 0)(font_size 9)))
+		(text "reset_n" (rect 229 307 500 624)(font "Arial" (color 0 0 0)))
+		(text " Audio " (rect 516 328 1074 666)(font "Arial" ))
+		(line (pt 224 32)(pt 320 32)(line_width 1))
+		(line (pt 320 32)(pt 320 328)(line_width 1))
+		(line (pt 224 328)(pt 320 328)(line_width 1))
+		(line (pt 224 32)(pt 224 328)(line_width 1))
+		(line (pt 225 52)(pt 225 156)(line_width 1))
+		(line (pt 226 52)(pt 226 156)(line_width 1))
+		(line (pt 319 52)(pt 319 76)(line_width 1))
+		(line (pt 318 52)(pt 318 76)(line_width 1))
+		(line (pt 225 172)(pt 225 196)(line_width 1))
+		(line (pt 226 172)(pt 226 196)(line_width 1))
+		(line (pt 225 212)(pt 225 236)(line_width 1))
+		(line (pt 226 212)(pt 226 236)(line_width 1))
+		(line (pt 225 252)(pt 225 276)(line_width 1))
+		(line (pt 226 252)(pt 226 276)(line_width 1))
+		(line (pt 225 292)(pt 225 316)(line_width 1))
+		(line (pt 226 292)(pt 226 316)(line_width 1))
+		(line (pt 0 0)(pt 544 0)(line_width 1))
+		(line (pt 544 0)(pt 544 344)(line_width 1))
+		(line (pt 0 344)(pt 544 344)(line_width 1))
+		(line (pt 0 0)(pt 0 344)(line_width 1))
+	)
+)

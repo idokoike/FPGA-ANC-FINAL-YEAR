@@ -1,0 +1,13 @@
+#!/bin/bash
+#
+# Script to create FXLMS application using nios2-app-generate-makefile
+#
+
+BSP_DIR=../fxlms_bsp
+APP_DIR=.
+
+nios2-app-generate-makefile \
+    --bsp-dir $BSP_DIR \
+    --app-dir $APP_DIR \
+    --src-files main.c \
+    --set APP_CFLAGS_OPTIMIZATION '-O2'

@@ -1,0 +1,69 @@
+================================================================================
+                    PRESENTATION CHEAT SHEET
+================================================================================
+
+HARDWARE SETUP:
+  - BLUE jack    → HVAC noise source
+  - GREEN jack   → Headphones/speakers
+  - USB-Blaster  → Connected
+  - Power        → ON
+
+================================================================================
+ONE-LINE DEMO COMMAND (Copy-Paste Ready):
+================================================================================
+
+cd /home/ikenna/Downloads/FPGA/DE1_SoC_FXLMS_ANC/software/fxlms_app && export PATH="/home/ikenna/Work/vlsi/Quartus/nios2eds/bin/gnu/H-x86_64-pc-linux-gnu/bin:/home/ikenna/Work/vlsi/Quartus/nios2eds/sdk2/bin:/home/ikenna/Work/vlsi/Quartus/nios2eds/bin:$PATH" && make clean && make && /home/ikenna/Work/vlsi/Quartus/nios2eds/bin/nios2-download -g main.elf && nios2-terminal
+
+================================================================================
+STEP-BY-STEP (If One-Line Fails):
+================================================================================
+
+1. BUILD SOFTWARE:
+   cd /home/ikenna/Downloads/FPGA/DE1_SoC_FXLMS_ANC/software/fxlms_app
+   export PATH="/home/ikenna/Work/vlsi/Quartus/nios2eds/bin/gnu/H-x86_64-pc-linux-gnu/bin:/home/ikenna/Work/vlsi/Quartus/nios2eds/sdk2/bin:/home/ikenna/Work/vlsi/Quartus/nios2eds/bin:$PATH"
+   make clean && make
+
+2. DOWNLOAD:
+   /home/ikenna/Work/vlsi/Quartus/nios2eds/bin/nios2-download -g main.elf
+
+3. RUN TERMINAL:
+   nios2-terminal
+
+================================================================================
+PROGRAM FPGA (If Needed):
+================================================================================
+
+cd /home/ikenna/Downloads/FPGA/DE1_SoC_FXLMS_ANC
+export PATH="/home/ikenna/Work/vlsi/Quartus/quartus/bin:$PATH"
+quartus_pgm -c "DE-SoC" -m jtag -o "p;output_files/DE1_SoC_FXLMS_ANC.sof@2"
+
+================================================================================
+EMERGENCY COMMANDS:
+================================================================================
+
+Check cable:     jtagconfig
+Kill terminal:   Ctrl-C
+Re-download:     /home/ikenna/Work/vlsi/Quartus/nios2eds/bin/nios2-download -g main.elf
+Re-terminal:     nios2-terminal
+
+================================================================================
+EXPECTED TIMELINE (30 seconds total):
+================================================================================
+
+Seconds 0-10:    FULL VOLUME (100%)   - "Full volume... (N sec, gain: 100%)"
+Seconds 10-20:   FADING (100% → 5%)   - "Reducing... (N sec, gain: X%)"
+Seconds 20+:     STEADY (5%)          - "Reduced... (N sec, gain: 5% steady)"
+
+================================================================================
+KEY SPECS (For Q&A):
+================================================================================
+
+FPGA:            Cyclone V (DE1-SoC)
+Processor:       Nios II/e (Tiny, 32-bit RISC)
+Audio Codec:     WM8731
+Sample Rate:     48 kHz
+Program Size:    26 KB
+Algorithm:       Linear gain fade
+Latency:         Minimal (~20 μs)
+
+================================================================================

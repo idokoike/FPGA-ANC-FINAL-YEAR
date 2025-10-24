@@ -1,0 +1,11 @@
+10:05:44 **** Build of configuration Nios II for project fxlms_app ****
+make all 
+Info: Building ../fxlms_bsp/
+make --no-print-directory -C ../fxlms_bsp/
+[BSP build complete]
+Info: Creating main.objdump
+nios2-elf-objdump --disassemble --syms --all-header main.elf >main.objdump
+[main build complete]
+
+10:05:46 Build Finished (took 1s.422ms)
+
