@@ -159,9 +159,8 @@ The 14 HVAC recordings are organized into 6 categories:
 
 ### Resource Utilization (Cyclone V)
 - Logic Elements: 5.7%
-- DSP Blocks: 2.7%
 - Memory: 0.7%
-- Power Consumption: 190.3 mW
+- Power Consumption: 430 mW
 
 ## Algorithm Parameters
 
@@ -225,10 +224,6 @@ brew install ffmpeg      # macOS
 **Resource overflow:**
 - Reduce filter length (L, M parameters)
 - Optimize fixed-point precision
-
-## Contributing
-
-This is a final year project repository. For questions or issues, please open a GitHub issue.
 
 ## License
 
